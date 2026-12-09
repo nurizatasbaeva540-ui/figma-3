@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аренда квартир в Березниках — Домашняя гостиница</title>
+    <!-- Шрифттерди кошуу (Montserrat) -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Стилдер файлын туташтыруу -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <!-- 1- СУРОТ: БАШКЫ БЕТ (HEADER,HERO БЛОГУ ЖАНА 4 АРТЫКЧЫЛЫК ) -->
+
+    <section class="hero-wrapper">
+        <!-- Оң жактагы көк фон (Figma макетиндегидей) -->
+        <div class="blue-bg"></div>
+
+        <div class="container">
+            <!-- Навигация (Жогорку меню) -->
+            <header class="header">
+                <div class="logo-box">
+                    <span class="logo-top">аренда</span>
+                    <span class="logo-bottom">квартир <span class="badge-59">59</span></span>
+                </div>
+
+                <nav class="nav-menu">
+                    <a href="#main" class="nav-link active">Главная</a>
+                    <a href="#apartments" class="nav-link">Квартиры</a>
+                    <a href="#contacts" class="nav-link">Контакты</a>
+                    <a href="#about" class="nav-link">О нас</a>
+                </nav>
+
+                <div class="header-contacts">
+                    <a href="mailto:mail@yandex.ru" class="contact-item">
+                        <span class="icon-circle">✉</span> mail@yandex.ru
+                    </a>
+                    <a href="tel:+79197142500" class="contact-item">
+                        <span class="icon-circle">📞</span> +7 (919) 714-25-00
+                    </a>
+                    <button class="btn-glow btn-orange modal-trigger">Заказать звонок</button>
+                </div>
+            </header>
+
+            <!-- Негизги экран (Аренда квартир в Березниках) -->
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Аренда квартир <br> в Березниках</h1>
+                    <p>На длительный срок <br> или посуточно</p>
+                    <a href="#apartments" class="btn-glow btn-orange btn-large">Смотреть варианты</a>
+                </div>
+
+                <!-- Башкы беттеги конок бөлмөнүн сүрөтү -->
+                <div class="hero-image-box img-hover-effect">
+                    <img src="/img/img.png" alt="Аренда квартир в Березниках">
+                </div>
+            </div>
+
+            <!-- 1-сүрөттүн астындагы 4 карточка (Артыкчылыктар) -->
+            <div class="features-grid">
+                <div class="feature-card card-glow">
+                    <img src="/img/XMLID 1619.png" alt="Договор" class="feature-icon">
+                    <p>Заключаем договоры, предоставляет отчётные документы</p>
+                </div>
+                <div class="feature-card card-glow">
+                    <img src="/img/Деньги.png" alt="Расчет" class="feature-icon">
+                    <p>Наличный и безналичный расчёт</p>
+                </div>
+                <div class="feature-card card-glow">
+                    <img src="/img/Group 13.png" alt="24/7" class="feature-icon">
+                    <p>Бронирование и заселение круглосуточно</p>
+                </div>
+                <div class="feature-card card-glow">
+                    <img src="/img/Group 13 (1).png" alt="Безопасность" class="feature-icon">
+                    <p>Полная конфиденциальность</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ <!-- 2-СУРОТ: БИЗДИН БАТИРЛЕР (НАШИ КВАРТИРЫ ) -->
+    <section class="apartments-section" id="apartments">
+        <div class="container">
+            <h2 class="section-title blue-title">Наши квартиры</h2>
+
+            <div class="apartments-grid">
+                <!-- 1-батир (Чоң карточка) -->
+                <div class="apt-card apt-wide img-hover-effect">
+                    <img src="/img/Background (7).png" alt="Однокомнатная квартира">
+                    <div class="apt-overlay">
+                        <h3>Однокомнатная квартира</h3>
+                        <div class="apt-bottom">
+                            <div>
+                                <p class="apt-price">Сутки: <strong>1 500 ₽</strong></p>
+                                <p class="apt-address">📍 Березники, ул. Юбилейная 108</p>
+                            </div>
+                            <button class="btn-glow btn-orange btn-sm">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2-батир (Кичине карточка) -->
+                <div class="apt-card apt-narrow img-hover-effect">
+                    <img src="/img/Background (8).png" alt="Трёхкомнатная квартира">
+                    <div class="apt-overlay">
+                        <h3>Трёхкомнатная квартира</h3>
+                        <div class="apt-bottom">
+                            <div>
+                                <p class="apt-price">Сутки: <strong>1 300 ₽</strong></p>
+                                <p class="apt-address">📍 Березники, ул. Гагарина 89</p>
+                            </div>
+                            <button class="btn-glow btn-orange btn-sm">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3-батир (Жашыл белгиси бар) -->
+                <div class="apt-card apt-narrow img-hover-effect">
+                    <span class="badge-new">Новая квартира</span>
+                    <img src="/img/Background (9).png" alt="Двухкомнатная квартира">
+                    <div class="apt-overlay">
+                        <h3>Двухкомнатная квартира</h3>
+                        <div class="apt-bottom">
+                            <div>
+                                <p class="apt-price">Сутки: <strong>1 700 ₽</strong></p>
+                                <p class="apt-address">📍 Березники, ул. Власова 14</p>
+                            </div>
+                            <button class="btn-glow btn-orange btn-sm">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4-батир (Чоң карточка) -->
+                <div class="apt-card apt-wide img-hover-effect">
+                    <img src="/img/Background (10).png" alt="Пятикомнатная квартира">
+                    <div class="apt-overlay">
+                        <h3>Пятикомнатная квартира</h3>
+                        <div class="apt-bottom">
+                            <div>
+                                <p class="apt-price">Сутки: <strong>4 100 ₽</strong></p>
+                                <p class="apt-address">📍 Березники, ул. Шмидта 10</p>
+                            </div>
+                            <button class="btn-glow btn-orange btn-sm">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="center-btn">
+                <button class="btn-glow btn-orange btn-large">Смотреть все квартиры</button>
+            </div>
+        </div>
+    </section>
+
+<!-- 3- СУРОТ :БИЗ ЖОНУНДО (О НАС ) ЖАНА БАЙЛАНЫШ (КОНТАКТЫ + КАРТА) -->
+
+    <section class="about-contacts-section" id="about">
+        <div class="container">
+            <!-- Биз жөнүндө бөлүмү -->
+            <h2 class="section-title">О нас</h2>
+            <div class="about-grid">
+                <p class="about-desc">
+                    Сегодня «Домашняя гостиница» — одна из крупнейших в Пермском крае гостиничных сетей, динамично
+                    расширяющая географический охват и повышающая качество сервиса.
+                </p>
+
+                <div class="stats-grid">
+                    <div class="stat-item card-glow">
+                        <img src="/img/deal 1.png" alt="Клиенты">
+                        <div>
+                            <span class="stat-num">40+</span>
+                            <span class="stat-label">Клиентов</span>
+                        </div>
+                    </div>
+                    <div class="stat-item card-glow">
+                        <img src="/img/review 2.png" alt="Отзывы">
+                        <div>
+                            <span class="stat-num">100+</span>
+                            <span class="stat-label">Отзывов</span>
+                        </div>
+                    </div>
+                    <div class="stat-item card-glow">
+                        <img src="/img/home 1.png" alt="Квартиры">
+                        <div>
+                            <span class="stat-num">9</span>
+                            <span class="stat-label">Квартир</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="divider-line">
+
+            <!-- Контакты жана Карта бөлүмү -->
+            <div class="contacts-grid" id="contacts">
+                <div class="contacts-info">
+                    <h2 class="section-title blue-title">Контакты</h2>
+                    <ul class="contact-list">
+                        <li><span class="blue-dot">📍</span> Пермский край, город Березники</li>
+                        <li><span class="blue-dot">✉</span> mail@yandex.ru</li>
+                        <li><span class="blue-dot">📞</span> +7 (919) 714-25-00</li>
+                    </ul>
+
+                    <div class="social-rows">
+                        <div class="social-row">
+                            <span><strong class="blue-dot">IG</strong> arendakvartir59</span>
+                            <a href="#" class="btn-glow btn-orange btn-xs">Подписаться</a>
+                        </div>
+                        <div class="social-row">
+                            <span><strong class="blue-dot">VK</strong> arendakvartir59</span>
+                            <a href="#" class="btn-glow btn-orange btn-xs">Подписаться</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Картанын сүрөтү -->
+                <div class="map-box img-hover-effect">
+                    <img src="/img/Map (1).png" alt="Карта города Березники">
+                </div>
+            </div>
+        </div>
+    </section>
+
+ <!-- 4- СУРОТ: КАРДАРЛАРДЫН ПИКИРЛЕРИ (ОТЗЫВЫ КЛИЕНТОВ) -->
+    <section class="reviews-section">
+        <div class="container">
+            <div class="reviews-header">
+                <h2 class="section-title white-title">Отзывы клиентов</h2>
+                <span class="big-quote-bg">”</span>
+            </div>
+
+            <div class="reviews-slider">
+                <button class="slider-arrow prev-btn">‹</button>
+
+                <div class="reviews-cards" id="reviewsContainer">
+                    <!-- 1-пикир -->
+                    <div class="review-card card-glow">
+                        <div class="review-top">
+                            <h3>Уютная квартира</h3>
+                            <span class="stars">★★★★★</span>
+                        </div>
+                        <p class="review-text">
+                            Первый раз отдыхали в Березниках, времени было мало соответственно жильё искали заранее.
+                            Залог вносили с опасением, и очень рады что они были напрасными. Всё супер. Нам понравилось!
+                        </p>
+                        <div class="review-author">
+                            <div>
+                                <strong>Екатерина Трушникова</strong>
+                                <span>г. Пермь</span>
+                            </div>
+                            <span class="review-date">2 января 2021</span>
+                        </div>
+                    </div>
+
+                    <!-- 2-пикир -->
+                    <div class="review-card card-glow">
+                        <div class="review-top">
+                            <h3>Клёвый вид на город</h3>
+                            <span class="stars">★★★★☆</span>
+                        </div>
+                        <p class="review-text">
+                            Хочу поблагодарить за квартиру на ул. Юбилейной, д. 108. Удобное месторасположение, совсем
+                            рядом с центром. Квартира уютная, соседей не слышно, мы прекрасно отдохнули. Все что нужно
+                            для приготовления еды есть.
+                        </p>
+                        <div class="review-author">
+                            <div>
+                                <strong>Иван Огородников</strong>
+                                <span>г. Краснокамск</span>
+                            </div>
+                            <span class="review-date">15 сентября 2019</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="slider-arrow next-btn">›</button>
+            </div>
+
+            <!-- Слайдер чекиттери -->
+            <div class="slider-dots">
+                <span class="dot"></span>
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+  <!-- 5- СУРОТ: БИЗГЕ ЖАЗЫНЫЗ (ФОРМА) ЖАНА АЯГЫ (FOOTER)  -->
+
+    <section class="contact-form-section">
+        <div class="container form-wrapper">
+            <!-- Сол жактагы ак форма -->
+            <div class="form-card card-glow">
+                <h2 class="blue-title">Напишите нам</h2>
+                <form id="feedbackForm">
+                    <input type="text" placeholder="Имя" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea rows="4" placeholder="Ваше сообщение" required></textarea>
+                    <button type="submit" class="btn-glow btn-orange">Отправить</button>
+                </form>
+            </div>
+
+            <!-- Оң жактагы директордун сөзү -->
+            <div class="director-quote">
+                <span class="orange-quote">“</span>
+                <p>
+                    Дорогой гость, если у тебя есть какие-то пожелания или притензии по улучшению качества обслуживания
+                    или просто хочешь оставить свой комментарий, то заполни форму. Мы обязательно ответим тебе, или
+                    опубликуем его на нашем сайте.
+                </p>
+                <div class="director-info">
+                    <strong>Татьяна Вячеславовна</strong>
+                    <span>Директор гостиницы</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Астыңкы ашкана сүрөтү жана Footer -->
+        <div class="footer-bg-wrapper">
+            <img src="/img/img (2).png" alt="Интерьер кухни" class="footer-bg-img">
+            <div class="footer-dark-overlay">
+                <div class="container">
+                    <footer class="footer-bar">
+                        <div class="footer-logo-btn">Логотип</div>
+                        <nav class="footer-nav">
+                            <a href="#main" class="active">Главная</a>
+                            <a href="#apartments">Квартиры</a>
+                            <a href="#contacts">Контакты</a>
+                            <a href="#about">О нас</a>
+                        </nav>
+                        <div class="footer-contacts">
+                            <span>✉ mail@yandex.ru</span>
+                            <span>📞 +7 (919) 714-25-00</span>
+                        </div>
+                        <div class="footer-socials">
+                            <a href="#" class="soc-btn">TG</a>
+                            <a href="#" class="soc-btn">FB</a>
+                            <a href="#" class="soc-btn">VK</a>
+                            <a href="#" class="soc-btn">IG</a>
+                        </div>
+                    </footer>
+                    <div class="footer-bottom">
+                        <span>© Copyright 2021, «Домашняя гостиница»</span>
+                        <a href="#">Пользовательское соглашение</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JavaScript файлын туташтыруу -->
+    <script src="script.js"></script>
+</body>
+
+</html>

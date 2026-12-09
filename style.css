@@ -1,0 +1,777 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+    scroll-behavior: smooth
+}
+
+body {
+    background-color: #ffffff;
+    color: #222222;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+.blue-title {
+    color: #2468E5;
+}
+
+.white-title {
+    color: #ffffff;
+}
+
+МЫШКА БАРГАНДА КЫЙМЫЛДАЙТ 
+
+.btn-glow {
+    position: relative;
+    overflow: hidden;
+    border: none;
+    border-radius: 50px;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.35s ease;
+    box-shadow: 0 6px 20px rgba(255, 122, 0, 0.4);
+}
+
+.btn-orange {
+    background: linear-gradient(90deg, #FF9900 0%, #FF6B00 100%);
+}
+
+/* Мышка барганда кнопка өйдө көтөрүлүп, айланасына алтын нур чачырайт */
+.btn-glow:hover {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 0 25px rgba(255, 153, 0, 0.9), 0 0 50px rgba(255, 107, 0, 0.6);
+}
+
+/* Кнопканын ичинен жарык шоола (блик) чуркап өтүүчү эффект */
+.btn-glow::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.7), transparent);
+    transform: skewX(-25deg);
+    transition: 0.6s;
+}
+
+.btn-glow:hover::before {
+    left: 140%;
+}
+
+.btn-large {
+    padding: 16px 36px;
+    font-size: 16px;
+}
+
+.btn-sm {
+    padding: 10px 22px;
+    font-size: 13px;
+}
+
+.btn-xs {
+    padding: 8px 18px;
+    font-size: 12px;
+}
+
+/* ОЗГОЧО ЭФФЕКТ СУРОТТОРГО МЫШКА БАРГАНДА КЫЙМЫЛДАЙТ ЖАНА ЖАРКЫРАЙТ ЭКИ */
+
+.img-hover-effect {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.img-hover-effect img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94), filter 0.4s ease;
+}
+
+/* Мышка барганда сүрөт жай чоңоюп, бир аз кыйшайып, көк-алтын нур менен жаркырайт */
+.img-hover-effect:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(36, 104, 229, 0.4), 0 0 20px rgba(255, 153, 0, 0.4);
+}
+
+.img-hover-effect:hover img {
+    transform: scale(1.09) rotate(1deg);
+    filter: brightness(1.08);
+}
+
+/* Карточкаларга мышка барганда көтөрүлүү эффекти */
+.card-glow {
+    transition: all 0.35s ease;
+}
+
+.card-glow:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(36, 104, 229, 0.25);
+}
+
+/* 1- СУРОТТУН СТИЛДЕРИ (HEADER,  HERO ЖАНА 4 АРТЫКЧЫЛЫК) */
+
+.hero-wrapper {
+    position: relative;
+    padding-bottom: 60px;
+}
+
+/* Оң жактагы көк фон */
+.blue-bg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 53%;
+    height: 85%;
+    background-color: #2468E5;
+    border-bottom-left-radius: 10px;
+    z-index: 1;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+}
+
+.logo-box {
+    display: flex;
+    flex-direction: column;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.logo-top {
+    font-size: 20px;
+    color: #222;
+}
+
+.logo-bottom {
+    background: #222;
+    color: #fff;
+    padding: 3px 6px;
+    font-size: 14px;
+    margin-top: 2px;
+}
+
+.badge-59 {
+    color: #FF8A00;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #222;
+    font-weight: 600;
+    font-size: 14px;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.nav-link.active::after,
+.nav-link:hover::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #FF8A00;
+}
+
+.header-contacts {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.contact-item {
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.icon-circle {
+    background: #fff;
+    color: #2468E5;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    align-items: center;
+    gap: 30px;
+    margin: 30px 0 50px;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.hero-image-box {
+    height: 380px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.feature-card {
+    background: #fff;
+    padding: 25px 20px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.feature-icon {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    transition: transform 0.4s ease;
+}
+
+.feature-card:hover .feature-icon {
+    transform: scale(1.2) rotate(8deg);
+}
+
+.feature-card p {
+    font-size: 13px;
+    line-height: 1.4;
+    color: #333;
+    font-weight: 500;
+}
+
+/* 2-СУРОТТУН СТИЛДЕРИ (НАШИ КВАРТИРЫ) */
+
+.apartments-section {
+    padding: 60px 0;
+}
+
+.apartments-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 24px;
+}
+
+.apt-wide {
+    grid-column: span 7;
+}
+
+.apt-narrow {
+    grid-column: span 5;
+}
+
+.apt-card {
+    height: 290px;
+    color: #fff;
+}
+
+.apt-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.75) 100%);
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.apt-overlay h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+.apt-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.apt-price {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.apt-address {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+.badge-new {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    background: #38C172;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 20px;
+    z-index: 3;
+}
+
+.center-btn {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* 3-СУРОТТУН СТИЛДЕРИ (О НАС ЖАНА КОНТАКТЫ + КАРТА) */
+
+.about-contacts-section {
+    padding: 50px 0 80px;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-desc {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #444;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.stat-item img {
+    width: 50px;
+    height: 50px;
+}
+
+.stat-num {
+    display: block;
+    font-size: 28px;
+    font-weight: 800;
+    color: #2468E5;
+}
+
+.stat-label {
+    font-size: 14px;
+    color: #555;
+}
+
+.divider-line {
+    border: none;
+    height: 1px;
+    background: #2468E5;
+    opacity: 0.3;
+    margin: 50px 0;
+}
+
+.contacts-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.contact-list {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.contact-list li {
+    margin-bottom: 16px;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.blue-dot {
+    background: #2468E5;
+    color: #fff;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+}
+
+.social-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 360px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.map-box {
+    height: 300px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* 4- СКРОТТУН СТИЛДЕРИ (ОТЗЫВЫ КЛИЕНТОВ) */
+
+.reviews-section {
+    background-color: #2468E5;
+    padding: 70px 0 130px;
+    position: relative;
+}
+
+.reviews-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.big-quote-bg {
+    font-size: 160px;
+    color: rgba(255, 255, 255, 0.12);
+    line-height: 0.5;
+    font-weight: 800;
+}
+
+.reviews-slider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    position: relative;
+}
+
+.reviews-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    width: 100%;
+}
+
+.review-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.review-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.review-top h3 {
+    color: #2468E5;
+    font-size: 18px;
+}
+
+.stars {
+    color: #FF9900;
+    letter-spacing: 2px;
+}
+
+.review-text {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.review-author {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    font-size: 13px;
+}
+
+.review-author strong {
+    display: block;
+    color: #2468E5;
+}
+
+.review-date {
+    color: #777;
+    font-size: 12px;
+}
+
+.slider-arrow {
+    background: #FF8A00;
+    color: #fff;
+    border: none;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    font-size: 22px;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.slider-arrow:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 15px #FF8A00;
+}
+
+.slider-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 25px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.dot.active {
+    background: #FF8A00;
+    width: 20px;
+    border-radius: 10px;
+}
+
+/* 5- СУРОТТУН СТИЛДЕРИ ( ФОРМ, ДИРЕКТОРДУН СОЗУ ЖАНА FOOTER) */
+.contact-form-section {
+    position: relative;
+    margin-top: -70px;
+}
+
+.form-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 50px;
+    align-items: center;
+    position: relative;
+    z-index: 5;
+}
+
+.form-card {
+    background: #fff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+.form-card h2 {
+    margin-bottom: 25px;
+    font-size: 26px;
+}
+
+.form-card input,
+.form-card textarea {
+    width: 100%;
+    padding: 14px 18px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-card input:focus,
+.form-card textarea:focus {
+    border-color: #2468E5;
+    box-shadow: 0 0 10px rgba(36, 104, 229, 0.2);
+}
+
+.form-card button {
+    width: 60%;
+    padding: 14px;
+    margin-top: 10px;
+}
+
+.director-quote {
+    padding-top: 50px;
+    position: relative;
+}
+
+.orange-quote {
+    font-size: 80px;
+    color: #FF8A00;
+    font-weight: 800;
+    line-height: 0.5;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.director-quote p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.director-info strong {
+    display: block;
+    color: #2468E5;
+    font-size: 15px;
+}
+
+.director-info span {
+    font-size: 13px;
+    color: #666;
+}
+
+/* Footer бөлүмү */
+.footer-bg-wrapper {
+    position: relative;
+    margin-top: -120px;
+    height: 420px;
+    overflow: hidden;
+}
+
+.footer-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.footer-dark-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.8) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-bottom: 25px;
+    color: #fff;
+}
+
+.footer-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-logo-btn {
+    background: #2468E5;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.footer-nav {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-nav a.active {
+    border-bottom: 2px solid #FF8A00;
+    padding-bottom: 4px;
+}
+
+.footer-contacts {
+    display: flex;
+    gap: 20px;
+    font-size: 13px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 10px;
+}
+
+.soc-btn {
+    background: #2468E5;
+    color: #fff;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.soc-btn:hover {
+    background: #FF8A00;
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 15px;
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+.footer-bottom a {
+    color: #fff;
+    text-decoration: none;
+}
